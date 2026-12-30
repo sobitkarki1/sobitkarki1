@@ -1,24 +1,25 @@
-<h1 align="center">Hi there  I'm Sobit Karki</h1>
+<h1 align="center">Sobit Karki</h1>
 
 <p align="center">
-  <b>Software Developer</b> passionate about building systems, experimenting with deep learning, and crafting tools that make life easier.
+  Software developer working across machine learning, Linux systems, and web applications.
 </p>
 
 ---
 
-##  About Me
-I'm a developer who enjoys working across a broad technical landscape including:
+## About Me
 
-- **Linux**
-- **Deep Learning**
-- **Blockchain**
-- **Embedded Systems**
+I build software across several technical areas:
 
-I love exploring new technologies, creating utilities, and experimenting with low-level, graphical, and ML‑based projects.
+- Neural networks and language models with NumPy and PyTorch
+- NEPSE data pipelines, dashboards, and financial forecasting tools
+- Linux-from-scratch projects and low-level system experiments
+- Web applications using PHP, Python, JavaScript, and TypeScript
+
+My projects range from small utilities to custom training pipelines and interactive applications.
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
 ### **Languages**
 `C` `C++` `Python` `PHP` `Bash`
@@ -31,18 +32,18 @@ I love exploring new technologies, creating utilities, and experimenting with lo
 
 ---
 
-##  Featured Projects
+## Featured Projects
 
-###  **[EasyService](https://github.com/sobitkarki1/EasyService)**
+### **[EasyService](https://github.com/sobitkarki1/EasyService)**
 A PHP-based service tool showcased in your profile’s pinned repositories.
 
-###  **OpenGL Experiments (Gists)**
+### **OpenGL Experiments (Gists)**
 - [GUI Splash Screen](https://gist.github.com/sobitkarki1/6ea27f3d7cdd402cca0ca67b371c0761) (`splash.cpp`)
 - [Rotating Cube in OpenGL](https://gist.github.com/sobitkarki1/2cb4cf98e9389c9d90136ad83804c068) (`RotatingCube.cpp`)
 
 ---
 
-##  Notable Scripts & Notebooks
+## Notable Scripts & Notebooks
 
 - **[Medium Articles Downloader](https://gist.github.com/sobitkarki1/0acdfad6feca91292fb751d55cf4030e)** – A Python script to download Medium posts in bulk.
 - **[CGI Form Handler in C](https://gist.github.com/sobitkarki1/ddc5d0b2ff8db2199b0671423922fe05)** – Lightweight server-side form processor.
@@ -50,7 +51,7 @@ A PHP-based service tool showcased in your profile’s pinned repositories.
 
 ---
 
-##  What I'm Exploring Right Now
+## What I'm Exploring Right Now
 
 - Advanced deep learning workflows
 - Linux system-level utilities
@@ -59,7 +60,7 @@ A PHP-based service tool showcased in your profile’s pinned repositories.
 
 ---
 
-##  Let's Connect
+## Let's Connect
 
 -  *Portfolio coming soon*
 -  Feel free to reach out for collaborations, open-source contributions, or ML/blockchain discussions.
