@@ -62,7 +62,7 @@ A PHP-based service tool showcased in your profile’s pinned repositories.
 
 ## Let's Connect
 
--  *Portfolio coming soon*
+-  [Portfolio](https://sobitkarki.com.np)
 -  Feel free to reach out for collaborations, open-source contributions, or ML/blockchain discussions.
 
 ---
